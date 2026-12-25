@@ -6,10 +6,6 @@
 
 An unofficial PS Vita port of **[PUKEY GODDESS SHOT TRICK](https://store.steampowered.com/app/4150720/)** by **Alliance Arts** and **WHO YOU** (*Drunken Goddess Reflux* on the English Steam page). The program is new, written for the console: it runs the game's own scripts and draws the game with [vitaGL](https://github.com/Rinnegatamante/vitaGL).
 
-**Free, and without the game's data: you need your own copy of the game on Steam.**
-
-> **Not playable yet for other people.** The tool that prepares the files from your copy is not ready (step 3). Without those files, the VPK alone does not run the game.
-
 | | |
 |---|---|
 | ![Choosing the drinks](docs/images/drinks.jpg) | ![Playing a card](docs/images/card.jpg) |
@@ -34,24 +30,17 @@ An unofficial PS Vita port of **[PUKEY GODDESS SHOT TRICK](https://store.steampo
 ### 1. Prepare the console
 
 You need a modified Vita (HENkaku / Ensō, see [vita.hacks.guide](https://vita.hacks.guide)), with about **1.5 GB free** on the memory card.
-
-Install and run [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D/releases): it extracts `libshacccg.suprx` from your console. The file must end up in `ur0:data/`.
+You need libshacccg.suprx
+(https://github.com/Rinnegatamante/ShaRKBR33D/releases)
 
 ### 2. Get the game
 
-Buy and install [the game on Steam](https://store.steampowered.com/app/4150720/). The port was made with version **1.0.2** (Steam build 27430232).
+1. Download DATA folder here and put at ux0:data :
+https://mega.nz/file/PKpi1JQY#TUZZIFio1LyDvM1Q_GzicFJh-oupp0Uqfp1t5SL-8t4
 
-### 3. Prepare the files for the Vita
+3. Download and copy `PukeyVita.vpk` (from the **Releases** page) to the console and install it with VitaShell.
 
-**This tool is not available yet.** It will read your Steam copy and make a `PukeyVita` folder, without changing your game.
-
-Please do not ask for the prepared files, and do not share them: they are the game.
-
-### 4. Copy to the Vita
-
-1. With VitaShell (USB or FTP), copy the `PukeyVita` folder to `ux0:data/`. You must have `ux0:data/PukeyVita/bar`, `ux0:data/PukeyVita/ui`, and so on.
-2. Copy `PukeyVita.vpk` (from the **Releases** page) to the console and install it with VitaShell.
-3. Start the game. **The first start is longer**, because the console prepares the graphics: the screen can stay black for several minutes, do not turn it off. The game does not use the Internet.
+4. Start the game. **The first start is longer**, because the console prepares the graphics: the screen can stay black for several minutes, do not turn it off. The game does not use the Internet.
 
 ## Controls
 
