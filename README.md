@@ -36,7 +36,7 @@ You need libshacccg.suprx
 ### 2. Get the game
 
 1. Download DATA folder here and put at ux0:data :
-https://mega.nz/file/PKpi1JQY#TUZZIFio1LyDvM1Q_GzicFJh-oupp0Uqfp1t5SL-8t4
+UDPATE IS COMING...
 
 3. Download and copy `PukeyVita.vpk` (from the **Releases** page) to the console and install it with VitaShell.
 
