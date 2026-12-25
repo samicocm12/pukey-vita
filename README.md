@@ -14,7 +14,7 @@ An unofficial PS Vita port of **[PUKEY GODDESS SHOT TRICK](https://store.steampo
 |---|---|
 | ![Choosing the drinks](docs/images/drinks.jpg) | ![Playing a card](docs/images/card.jpg) |
 | ![The bar between two rounds](docs/images/bar.jpg) | ![Searching the bar](docs/images/search.jpg) |
-| ![After a few strong drinks](docs/images/drunk.jpg) | ![The wall of paintings](docs/images/wall.jpg) |
+| ![After a few strong drinks](docs/images/drunk.jpg) | ![The controls menu](docs/images/controls.jpg) |
 
 *Pictures taken on a real Vita, some with a slightly older version whose lighting was different. The counter at the top left is not part of the game.*
 
